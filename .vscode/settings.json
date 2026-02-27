@@ -1,0 +1,5 @@
+{
+    "avdmanager.executable": "c:\\Android\\Android\\sdk\\cmdline-tools\\latest\\bin\\avdmanager.bat",
+    "avdmanager.sdkManager": "c:\\Android\\Android\\sdk\\cmdline-tools\\latest\\bin\\sdkmanager.bat",
+    "avdmanager.sdkPath": "C:\\Android\\Android\\sdk"
+}
